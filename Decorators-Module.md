@@ -1015,14 +1015,3 @@ public getCase () {
 ```
 **lodash docs**: https://lodash.com/docs/4.15.0#camelCase
 
----
-
-## Special Thanks
-
-I stand upon the shoulders of giants
-
-### lodash -- https://github.com/lodash/lodash/
-The **lodash** library is used extensively in the **Decorators** module.
-
-### dateformat -- https://github.com/felixge/node-dateformat
-The **dateformat** library is used by the **dateFormat** decorator.
