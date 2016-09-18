@@ -1,5 +1,8 @@
-
 # Jsonables Module
+
+- [Default Configuration](#default-configuration)
+- [Advanced Configuration Decorators](#advanced-json-serialization-configuration)
+- [Transformers](#transformers)
 
 The **Jsonables** decorators make a regular class JSON serializable and deserializable by adding a public `toJSON()` method and a hidden (by `Symbol`) deserialize method.
 
