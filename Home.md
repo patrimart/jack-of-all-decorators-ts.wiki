@@ -5,7 +5,7 @@ Is a **TypeScript** library that contains may useful class decorators to help re
 - **Decorators** wraps class members with convenient transformers, like **lodash** functions and others.
 
 ### Contents
-- [**Installation and Usage**](Installation-And-Usage)
+- [**Installation and Usage**](Installation-and-Usage)
 - [**Jsonables Module**](Jsonables-Module)
     - [Default Configuration](Jsonables-Module#default-configuration)
     - [Advanced Configuration Decorators](Jsonables-Module#advanced-json-serialization-configuration)
