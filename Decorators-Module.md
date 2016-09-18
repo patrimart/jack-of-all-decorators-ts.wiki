@@ -1,5 +1,9 @@
-
 # Decorators Module
+
+- [Default Configuration](Jsonables-Module#default-configuration)
+- [Advanced Configuration Decorators](Jsonables-Module#advanced-json-serialization-configuration)
+- [Transformers](Jsonables-Module#transformers)
+
 Class method decorators will allow you modify the behavior and/or return values of your methods. Primarily, this ability is pleasant when it can let the developer (1) avoid boiler-plate code or (2) add obvious functionality.
 
 Ultimately, the goal of the **Decorators** module is to allow developers to create more readable code faster.
