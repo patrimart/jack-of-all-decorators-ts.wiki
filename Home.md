@@ -3,6 +3,7 @@
 Is a **TypeScript** library that contains may useful class decorators to help remove some of the tiresome boiler-plate from TypeScript/JavaScript development.
 - **Jsonables** adds JSON Serialization/Deserialization to classes.
 - **Decorators** wraps class members with convenient transformers, like **lodash** functions and others.
+- **Dependency Injection** handles instantiation/destruction of class dependencies at the global and/or module level.
 
 ### Contents
 - [**Installation and Usage**](Installation-and-Usage)
@@ -17,4 +18,5 @@ Is a **TypeScript** library that contains may useful class decorators to help re
     - [Objects](#objects) -- `at, defaults, extend, includes,  mapKeys, mapValues, omit, orderBy, toTuples, toValues`
     - [Properties](Decorators-Module#properties) -- `getterSetter, setterGetter`
     - [Strings](Decorators-Module#strings) -- `cast, escape, pad, padLeft, padRight, repeat, runcate, trim, camelCase, kebabCase, snakeCase, startCase, titleCase, words`
+- [**Dependency Injection Module**](Dependency-Injection-Module)
 
